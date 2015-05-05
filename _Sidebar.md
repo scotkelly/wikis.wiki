@@ -1,4 +1,3 @@
 This is a sidebar.
-Need to create a reference link.
-
-`To create a reference link, use two sets of square brackets. [[my internal link|internal-ref]]`
+<br/>
+[Github Extension for VS](http://blogs.msdn.com/b/visualstudio/archive/2015/04/30/announcing-the-github-extension-for-visual-studio.aspx)
