@@ -1,0 +1,1 @@
+Scot's Wiki footer
